@@ -19,4 +19,9 @@ h1 { margin: 0; }
 input, select { font: inherit; padding: 10px; border: 1px solid #a6b8ab; border-radius: 8px; }
 section { margin-top: 28px; border-top: 1px solid #d5e0d8; overflow-wrap: anywhere; }
 [role="alert"] { color: #a12626; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { padding: 8px; border-bottom: 1px solid #d5e0d8; text-align: left; }
+.pagination { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.pagination button { font: inherit; }
 @media (max-width: 720px) { main { margin: 16px; padding: 20px; } }
