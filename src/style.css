@@ -1,0 +1,22 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172b25;
+  background: #f3f6f3;
+  line-height: 1.5;
+}
+body { margin: 0; }
+main {
+  max-width: 640px;
+  margin: 8vh auto;
+  padding: 32px;
+  background: white;
+  border: 1px solid #d5e0d8;
+  border-radius: 16px;
+}
+.eyebrow { color: #24694d; font-size: .75rem; font-weight: 700; letter-spacing: .08em; }
+h1 { margin: 0; }
+.upload, .sheet-select { display: grid; gap: 8px; margin-top: 24px; font-weight: 600; }
+input, select { font: inherit; padding: 10px; border: 1px solid #a6b8ab; border-radius: 8px; }
+section { margin-top: 28px; border-top: 1px solid #d5e0d8; overflow-wrap: anywhere; }
+[role="alert"] { color: #a12626; }
+@media (max-width: 720px) { main { margin: 16px; padding: 20px; } }
